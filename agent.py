@@ -1,3 +1,8 @@
+###################################################################################################
+##                                                                                               ##
+##  Focus on designing system prompts, formatting instructions, and controlling output behavior  ##
+##                                                                                               ##
+###################################################################################################
 import json
 import sys
 from openai import OpenAI
